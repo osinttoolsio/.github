@@ -1,65 +1,34 @@
-<br>
+<p>
+  <a href="https://osinttools.io">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="https://osintverse.com/brand/products/osinttools-logo-dark-2000.png">
+      <img src="https://osintverse.com/brand/products/osinttools-logo-light-2000.png" alt="OSINTTools by OSINTverse" width="420">
+    </picture>
+  </a>
+</p>
 
+[OSINTTools](https://osinttools.io) is a directory of 1,600+ human-reviewed OSINT tools. Explore them by email, username, phone, domain, IP or image, and follow new and retired tools every week.
 
-# 🚀 Welcome to OSINT Ambition!
+## Start here
 
-## Cybersecurity and Intelligence | Research and Development 
+- [Browse the tools](https://osinttools.io/tools/)
+- [Get started](https://osinttools.io/get-started/)
+- [Read the guides](https://osinttools.io/guides/)
+- [Compare tools](https://osinttools.io/compare/)
+- [See what changed this week](https://osinttools.io/updates/)
+- [Use the directory from your AI app](https://osinttools.io/mcp-server/)
+- [Submit a tool](https://osinttools.io/submit/)
 
-Welcome to our organization where we specialize in Open-Source Intelligence, Cybersecurity, and advanced technologies. 
+How tools are chosen: [curation policy](https://osinttools.io/curation-policy/).
 
-## What We Do
+## Part of OSINTverse
 
-- 👨‍💻 We offer expert consulting services in the field of Open Source Intelligence.
-- 🧠 We provide background checks for individuals and companies.
-- 🎯 We focus on researching and developing innovative technologies and methodologies in OSINT.
-- 🔒 We ensure privacy protection and offer intelligence services for our clients.
+OSINTTools is made by [OSINTverse](https://osintverse.com). See also [Spiderfootplus](https://spiderfootplus.com), the open-source OSINT and attack-surface scanner, and [OSINTblogs](https://osintblogs.com).
 
-## Why Choose Us?
+## Contact
 
-✅ Top-notch Expertise: Our team comprises experienced professionals with extensive knowledge in Intelligence, Cybersecurity, and research & Development.
-
-✅ Innovation and Technology: We excel in utilizing modern technologies and methodologies. We stay up to date with the latest trends and apply them to our work.
-
-✅ Customized Solutions: Each project is uniquely tailored to our client's specific needs. We provide personalized and customized solutions.
-
-✅ Confidentiality and Reliability: We ensure data security and collaborate with trusted partners, adhering to strict privacy regulations.
-
-## How to Contact Us?
-
-If you're interested in our services or want to learn more, feel free to contact us through:
-
-- 🌐 Instagram : [@OSINTAmbition](https://www.instagram.com/osintambition/)
-- 🟢 Twitter : [@OSINTAmbition](https://twitter.com/osintambition)
-- 📧 Email: osintambition@gmail.com
-
-
-## Join Us!
-
-If you're passionate about Open Source Intelligence, Cybersecurity, research & development, or private information , background checks and news verification, join our team! We're looking for talented individuals who want to make a difference. 
-
-Drop a mail to our founder at dheerajyadavmandlana@gmail.com
-
-
-#### 👁️‍🗨️👁️‍🗨️ Stay updated on our latest activities by following us on social media:
-Official Mail - hi@osintambition.org
-
-Newsletter - [osintupdates.com](https://osintupdates.com/)
-
-Spiderfootplus - [spiderfootplus.com](https://spiderfootplus.com) — open-source OSINT and attack-surface scanner
-
-GitHub - [https://github.com/osintambition](https://github.com/osintambition)
-
-Twitter - [https://twitter.com/osintambition](https://twitter.com/osintambition)
-
-Telegram - [https://t.me/osintambition](https://t.me/osintambition)
-
-    
-Looking forward to having you with us!
-
-
-
-<br><br>
-
-
-
-* * *
+- Email: [hi@osinttools.io](mailto:hi@osinttools.io)
+- X: [@osintversehq](https://x.com/osintversehq)
+- LinkedIn: [OSINTverse](https://www.linkedin.com/company/osintverse)
+- YouTube: [@osintversehq](https://www.youtube.com/@osintversehq)
+- Reddit: [r/OSINTVerse](https://www.reddit.com/r/OSINTVerse/)
